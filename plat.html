@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,">
+  <title>Hello, World!</title>
+  <link rel="stylesheet" href=".css">
+</head>
+<body>
+  <input id="h1" type="number" value="10">
+<button onclick="run()">Run</button>
+
+<script>
+function run() {
+  let i = Number(document.getElementById("h1").value);
+  while (i <= 15){
+    console.log(i);
+    i = i + 1;
+  }
+}
+</script>
+</body>
+</html>

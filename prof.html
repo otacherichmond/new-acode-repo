@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Video for Logged In Users</title>
+  <style>
+    #videoBox { display: none; } /* Hide video by default */
+    body { font-family: Arial; text-align: center; margin-top: 50px; }
+    button { padding: 10px 20px; margin: 10px; cursor: pointer; }
+  </style>
+   <script src="prof.js"></script>
+</head>
+<body>
+
+  <h2>Video Access</h2>
+  
+  <div id="loginBox">
+    <button onclick="login()">Log In</button>
+  </div>
+
+  <div id="videoBox">
+    <p>Welcome! Video is unlocked.</p>
+    <video id="myVideo" width="400" controls
+      loop >
+      <source src="CODm.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+    <br>
+    <button onclick="logout()">Log Out</button>
+  </div>
+
+ 
+</body>
+</html>

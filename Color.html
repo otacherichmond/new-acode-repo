@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1"
+        />
+        <title>Hello, World!</title>
+        <style>
+            #black {
+                background-color: black;
+                color: white;
+            }
+            #white {
+                background-color: white;
+                color: black;
+            }
+            button {
+                margin: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <button id="black" onclick="setColor('black')">Black</button>
+        <button id="white" onclick="setColor('white')">white</button>
+        <button>random</button>
+        <script>
+            let black = document.getElementById("pink").style.backgroundColor
+            let white = document.getElementById("red").style.backgroundColor
+
+            function setColor(color){
+              = color
+            }
+            function setColor(color){
+              black = color
+            }
+        </script>
+    </body>
+</html>

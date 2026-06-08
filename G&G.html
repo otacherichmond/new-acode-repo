@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,">
+  <title>G&G Farmers Market.</title>
+  <link rel="stylesheet" href="G&G.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+  p,h2 {
+    font-family: Lobster, sans-serif;
+  } 
+  h1 {
+   font-family: Shadows Into Light, sans-serif; 
+  }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="img" src="logo1.jpg" alt="G&G farmers market logo">
+    <nav>
+      <ul class="navbar">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#service">Services</a></li>
+        <li><a href="#contact">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <!-- home -->
+    <section id="home" class="hero">
+      <h1>Fresh food stuff<br> delivered in <br>Abuja.</h1>
+      <p>We don&apos;t just sell food stuff.<br> We value our customers <br>and give them the services<br> they require.</p>
+      <a class="button" href="shop-now.html">Shop Now</a>
+    </section>
+    <!-- sevices -->
+     <section  id="service" class="container">
+       <h2>Our Services</h2>
+        <a href="product.html?name=Garri&size=50kg&price=50000&img=garri.jpeg" class="box garri">
+         <img src="garri.jpeg" alt="garri">
+         <p>50kg bag of Garri.</p>
+         <p>Price: &#8358;50,000</p>
+       </a>
+        <a href="product.html?name=Rice&size=50kg&price=100000&img=rice.jpeg" class="box bean">
+         <img src="rice.jpeg" alt="rice">
+         <p>50kg bag of Rice</p>
+         <p>Price: &#8358;100,000</p>
+       </a>
+      <a href="product.html?name=Garri&size=50kg&price=50000&img=garri.jpeg" class="box garri">  
+         <img src="beans.jpeg" alt="beans">
+         <p>50kg bag of Beans</p>
+         <p>Price: &#8358;60,000</p>
+       </a>
+       <a href="product.html?name=beans&size=70kg&price=123000&img=beans.jpeg" class="box bean">
+         <img src="beans.jpeg" alt="beans">
+         <p>70kg bag of Beans</p>
+         <p>Price: &#8358;123,000</p>
+       </a>
+       <div class="paragraph">
+       <p class="p">Checkout more goods.</p>
+       <a class="more" href="shop-now.html">More</a>
+       </div>
+    </section>
+    <!--About-->
+    <div class="about" id="about">
+      <h2>About G&G Farmer&apos;s market</h2>
+     <article>
+       <p>G&G farmers market was established<br> 21st October 2026. With the sole<br> aim of <span style="color: blue; font-weight: bold;">offering services to<br> their customers.</span>G&G farmers<br> was established by <span style="color: blue;"><abbr>Mrs.</abbr> Gloria Gideon Abgo</span><br> also known as <span style="color: blue;">Fije.</span> </p>
+       <img src="fije.jpg" alt="Richmond profile" 
+       >
+       
+    </article>
+      <hr class="hr">
+      <p> We are not just selling goods, we are offering the best services to our customers. With your trust for us our business grows and we also try as much as possible to improve our services being rendered.</p>
+    </div>
+    <!-- Contact -->
+  </main>
+  <div class="footer">
+  
+      <form action="https://formsubmit.co/otacherichmond@gmail.com" method="post">
+        <fieldset>
+            <legend>Place Your Order</legend>
+
+          <label for="email">
+                Email:
+           <input type="email" id="email" maxlength="27" minlength="5" placeholder="Enter your email" required>
+          </label><br>
+                    <label for="name">
+            Address:
+            <input type="text" id="name" maxlength="50" minlength="3" placeholder="Enter your address" required>
+          </label><br>
+            <label for="choice" class="choice">
+              Items needed:
+            </label><br>
+           <textarea id="choice"rows="4" required></textarea>
+          <div class="btn">
+            <button class="submit" type="submit" >Send</button>
+            <button class="reset" type="reset" >Clear</button>
+          </div>
+        </fieldset>
+      </form>
+    <section id="contact" class="ctn" >
+    <p class="para" >To get more information contact us on:</p>
+    <div class="contact">
+      <p>Twitter<a href="https://x.com/Richmond Otache" ><i class="fa-brands fa-x-twitter"></i></a></p>
+      <p>Facebook <a href="https://facebook.com/gloria otache"><i class="fa-brands fa-facebook"></a></i></p>
+      <p>Whatsapp<a href="https://wa.me/2348145495375?text=Hi%20KODAK,%20I%20want%20a%20website"> <i class="fa-brands fa-whatsapp"></a></i></p>
+    </div>
+  </section>
+    <hr>
+  <footer>
+    <p>&copy; 2026 G&G farmers market</p>
+  </footer>
+  </div>
+</body>
+</html>

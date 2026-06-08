@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,">
+  <title>Hello, World!</title>
+  <link rel="stylesheet" href="Calculator.css">
+</head>
+<body>
+  <h1>My Calculator</h1>
+  <div id="Calculator">
+    <h1>Casio fx-991ms</h1>
+    <input id="display" readonly>
+    <div id="keys">
+     <button onclick="displayOnInput('+')" class="operators">+</button>
+      <button onclick="displayOnInput('7')">7</button>
+      <button onclick="displayOnInput('8')">8</button>
+      <button onclick="displayOnInput('9')">9</button>
+       <button onclick="displayOnInput('-')" class="operators">-</button>
+      <button onclick="displayOnInput('4')">4</button>
+      <button onclick="displayOnInput('5')">5</button>
+      <button onclick="displayOnInput('6')">6</button>
+      <button onclick="displayOnInput('*')" class="operators">x</button></button>
+      <button onclick="displayOnInput('1')">1</button>
+      <button onclick="displayOnInput('2')">2</button>
+      <button onclick="displayOnInput('3')">3</button>
+      <button onclick="displayOnInput('/')" class="operators">/</button>
+      <button onclick="displayOnInput('0')">0</button>
+      <button onclick="displayOnInput('.')">.</button>
+      <button onclick="calculate()">=</button>
+      <button onclick="clearDisplay()" class="operators">C</button>
+      <button onclick="displayOnInput('%')">RMD</button>
+    </div>
+  </div>
+  <script src="Calculator.js" >
+  </script>
+</body>
+</html>

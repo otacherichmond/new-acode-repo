@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+  <input id="alpha" type="text" oninput="makeUpper()">
+<input id="display" type="text" readonly>
+  <script>
+  let display = document.getElementById("display");
+let alpha = document.getElementById("alpha"); // use 'alpha' as variable name
+
+function displayOnInput(input){
+  display.value += input;
+}
+
+function makeUpper(){ // changed name
+  alpha.value = alpha.value.toUpperCase();
+}</script>
+</body>
+</html>

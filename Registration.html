@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>Document</title>
+        <style>
+            body {
+                background-color: hsl(250, 6.9%, 80%);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                flex-direction: column;
+            }
+            .calculator {
+                background-color: hsl(316.8, 0%, 20%);
+                border-radius: 10px;
+                padding: 10px;
+                max-width: 350px;
+            }
+            h1 {
+                margin: 0;
+            }
+            #display {
+                width: 100%;
+                font-size: 60px;
+                font-weight: bold;
+                margin: 5px auto;
+                background-color: hsl(316.8, 0%, 40%);
+                border: none;
+                color: white;
+            }
+            .keypard {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 10px;
+                overflow: hidden;
+            }
+            button {
+                width: 70px;
+                height: 70px;
+                border-radius: 100px;
+                border: none;
+                font-size: 2rem;
+                font-weight: bold;
+                background-color: hsl(250, 0.6%, 30%);
+            }
+            button:nth-child(15) {
+                background-color: hsl(250, 0.6%, 0%);
+                color: white;
+                border-radius: 20px;
+            }
+            button:hover {
+                background-color: hsl(250, 0.6%, 60%);
+            }
+            .keypard .operators {
+                background-color: hsl(25.6, 80.6%, 50%);
+            }
+            .keypard .operators:hover {
+                background-color: hsl(25.6, 80.6%, 60%);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="calculator">
+            <input readonly id="display" />
+            <div class="keypard">
+                <button class="keys" onclick="displayOnInput('7')" id="key">7</button>
+                <button class="keys" onclick="displayOnInput('8')"id="key">8</button>
+                <button class="keys" onclick="displayOnInput('9')"id="key">9</button>
+                <button
+                    class="keys"
+                    onclick="displayOnInput('+')"
+                    class="operators"
+                >
+                    +
+                </buton>
+                <button class="keys" onclick="displayOnInput('4')"id="key">4</button>
+                <button class="keys" onclick="displayOnInput('5')"id="key">5</button>
+                <button class="keys" onclick="displayOnInput('6')"id="key">6</button>
+                <button
+                    class="keys"
+                    onclick="displayOnInput('-')"
+                    class="operators"
+                >
+                    -
+                </button>
+                <button class="keys" onclick="displayOnInput('1')"id="key">1</button>
+                <button class="keys" onclick="displayOnInput('2')"id="key">2</button>
+                <button class="keys" onclick="displayOnInput('3')"id="key">3</button>
+                <button
+                    class="keys"
+                    onclick="displayOnInput('*')"
+                    class="operators"
+                >
+                    *
+                </button>
+                <button class="keys" onclick="displayOnInput('00')">00</button>
+                <button class="keys" onclick="displayOnInput()">0</button>
+                <button class="keys" onclick="calculate()">=</button>
+                <button
+                    class="keys"
+                    onclick="displayOnInput('/')"
+                    class="operators"
+                >
+                    /
+                </button>
+                <button onclick="calculateSquare('**2')"><sup>²</sup></button>
+                <button class="keys" onclick="clearDisplay()" class="operators">
+                    C
+                </button>
+                <button onclick="calculateSquareRoot(Math.sqrt())">√</button>
+            </div>
+        </div>
+       <script>
+         let key = document.getElementById("key").value
+            let display = document.getElementById("display");
+            function displayOnInput(input) {
+                display.value += input;
+            }
+            function calculateSquare(key){
+              display.value += key
+            }
+            function calculateSquareRoot(key){
+              diplay.value += key
+            }
+            function clearDisplay() {
+                display.value = "";
+            }
+            function calculate() {
+                try {
+                    display.value = eval(display.value);
+                } catch (error) {
+                    display.value = "error";
+                }
+            }
+        </script>
+    </body>
+</html>

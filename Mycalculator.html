@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,">
+  <title>Hello, World!</title>
+  <link rel="stylesheet" href="Mycalculator.css">
+</head>
+<body>
+  <div id="calculator">
+    <input id="display" readonly>
+    <div id="keys">
+      <button onclick="displayOnInput('9')" >9</button>
+      <button onclick="displayOnInput('8')" >8</button>
+      <button onclick="displayOnInput('7')" >7</button>
+      <button onclick="clearDisplay()" class="operator">C</button>
+      <button onclick="displayOnInput('6')" >6</button>
+      <button onclick="displayOnInput('5')" >5</button>
+      <button onclick="displayOnInput('4')" >4</button>
+      <button onclick="displayOnInput('+')" class="operator">+</button>
+      <button onclick="displayOnInput('3')" >3</button>
+      <button onclick="displayOnInput('2')" >2</button>
+      <button onclick="displayOnInput('1')" >1</button>
+      <button onclick="displayOnInput('-')" class="operator">-</button>
+      <button onclick="displayOnInput('.')" >.</button>
+      <button onclick="displayOnInput('0')" >0</button>
+      <button onclick="displayOnInput('00')" >00</button>
+      <button onclick="displayOnInput('/')" class="operator">/</button>
+      <div class="function">
+        <button onclick="calculate()" class="equalto">=</button>
+        <button onclick="displayOnInput('*')" class="operator">x</button>
+      </div>
+    </div>
+  </div>
+  <script src="Mycalculator.js"></script>
+</body>
+</html>

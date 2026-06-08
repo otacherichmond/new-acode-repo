@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,">
+  <title>Hello, World!</title>
+  <link rel="stylesheet" href=".css">
+  <style>
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+    h1 {
+      text-align: center;
+    }
+    label {
+      margin: 10px;
+      text-align: center;
+    }
+    input {
+    margin: 10px 0;
+    }
+    form {
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      flex-flow: row wrap;
+    }
+  button{
+    align-self: center;
+  }
+  p {
+    text-align: center;
+    font-size: 2rem;
+    margin: 5px 0;
+    background-color: #222222;
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+    align-self: center;
+    padding: 10px 15px;
+  }
+  @media (min-width: 768px){
+    body {
+      font-size: 3rem;
+    }
+   input{
+     font-size: 3rem;
+   }
+   button{
+     font-size: 3rem;
+   }
+  }
+  </style>
+</head>
+<body>
+  <h1>Check if a number is odd or even</h1>
+<form onsubmit="event.preventDefault()">
+  <label>Enter 1st number:
+    <input id="num1" type="number"></label><br>
+  <label>Enter 2nd number:
+    <input id="num2" type="number"></label><br>
+</form>
+<button onclick="showResult()">Answer</button>
+  <p id="result"></p>
+<script>
+function showResult(){
+    let num1 = Number(document.getElementById("num1").value);
+    let num2 = Number(document.getElementById("num2").value);
+    let result = document.getElementById("result");
+
+    if (num1 % 2 === 0 && num2 % 2 === 1){
+        result.innerHTML = "Result: " + `${num1} is an even number and ${num2} is an odd number`;
+    } 
+    else if (num1 % 2 !== 0 && num2 % 2 === 0){
+        result.innerHTML = "Result: " + `${num1} is an odd number and ${num2} is an even number`;
+    } 
+    else if (num1 % 2 === 0 && num2 % 2 === 0){
+        result.innerHTML ="Result: " +  `both ${num1} and ${num2} are even numbers`;
+    } 
+    else if (num1 % 2 !== 0 && num2 % 2 !== 0){
+        result.innerHTML = "Result: " + `both ${num1} and ${num2} are odd numbers`;
+    } 
+    else {
+        result.innerHTML ="Result: " + "I don't know";
+    }
+}
+</script>
+</body>
+</html>

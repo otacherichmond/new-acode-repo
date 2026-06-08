@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0,"
+        />
+        <title>Hello, World!</title>
+        <link rel="stylesheet" href=".css" />
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body {
+                height: 100vh;
+            }
+            .column {
+                position: relative;
+                height: 100vh;
+            }
+
+            .column h1 {
+                text-transform: uppercase;
+                min-height: 3rem;
+            }
+            h1 {
+                text-align: center;
+                background: #636363;
+                color: #fff;
+                position: sticky;
+                top: 0;
+            }
+            .column:nth-child(3) h1 {
+                background-color: red;
+            }
+            .column:nth-child(2) h1 {
+                background-color: blue;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="container"></div>
+
+        <script>
+            let container = document.getElementById("container");
+
+            for (let i = 1; i <= 200; i++) {
+                let bgColor = i % 2 === 0 ? "blue" : "red"; // even=blue, odd=red
+
+                container.innerHTML += `
+    <div class="column" id="loop-${i}">
+      <h1  style="background-color: ${bgColor}">
+       hello world. 
+      </h1>
+         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum, provident soluta! Expedita nam dignissimos modi aliquam, debitis voluptates, suscipit fuga excepturi quam quasi minima officia eveniet recusandae! Voluptatem laboriosam voluptate, vero natus eum autem iste magni corrupti accusamus ipsum ullam minus repudiandae reiciendis, a adipisci ab voluptates! Ut maxime, neque nam distinctio reprehenderit nihil vitae voluptatibus dolorem quisquam quibusdam praesentium quam vero quas aliquid sint ad, reiciendis. Odio, facere, saepe?</p>
+         
+      </div>
+    `;
+            }
+        </script>
+    </body>
+</html>

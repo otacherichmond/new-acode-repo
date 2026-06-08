@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,">
+  <title>Hello, World!</title>
+  <link rel="stylesheet" href=".css">
+  <style>
+      * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: hsl(25.6,51.2%,17%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    div {
+      background-color: white;
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      flex-direction: row;
+    }
+    input {
+      border: none;
+      font-size: 25px;
+      padding: 5px;
+    }
+    img {
+      border: none;
+      font-size: 20px;
+      margin: 5px;
+      height: 25px;
+      width: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <input type="password" placeholder="enter password" id="password">
+    <img src="eyeopen.png" id="show" onclick="showPassword()">
+  </div>
+  <script>
+  let password = document.getElementById("password")
+  let show = document.getElementById("show")
+  
+  function showPassword(){
+    if(password.type == "password"){
+      password.type = "text"
+      show.src = "eyeclose.png"
+    }else {
+      password.type = "password"
+      show.src = "eyeopen.png"
+    }
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Gravitas+One&family=Lobster&family=Shadows+Into+Light&display=swap');
+
+p {
+ font-family: Lobster, sans-serif;
+  color: darkblue;
+  font-weight: 200px;
+}
+h1,h2,h3 {
+ font-family: Gravitas One, sans-serif;
+  color: whitesmoke;
+}
+body {
+ background-image: url('Anime.jpg');
+  width: 100%;
+  max-width: 400px;
+  background-repeat: repeat;
+}
+li,ul,ol {
+  font-family: Lobster, sans-serif;
+  color: darkred;
+}
+{
+ background-image: url('muzan.jpg');
+  width: 100%;
+  max-width: 400px;
+  background-repeat: repeat;
+}
+.h1 {
+ font-family: Shadows Into Light, sans-serif;
+}
